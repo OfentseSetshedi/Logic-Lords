@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <title>AI Natives</title>
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="header-inner">
+        <div class="brand">AI Natives.</div>
+
+        <nav class="nav">
+          <button data-page="home">Home</button>
+          <button data-page="aboutPage">About</button>
+          <button data-page="contactPage">Contact</button>
+        </nav>
+
+        <div class="auth-buttons">
+          <button class="ghost-btn">Login</button>
+          <button class="solid-btn">Register</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div id="homeView" class="home-view active">
+        <section id="home" class="hero">
+          <div>
+            <div class="badge">Welcome to AI Natives</div>
+            <h1>Inclusive digital access & smart job support</h1>
+            <p>
+              AI Natives is a platform built to support people with disabilities through accessibility tools,
+              voice assistance, navigation help, and job opportunities in one clean experience.
+            </p>
+
+            <div class="hero-actions">
+              <button class="tour-btn" id="takeTourBtn">Take a tour</button>
+              <button class="learn-btn">Learn more</button>
+            </div>
+
+            <div class="cards" id="featureCards"></div>
+          </div>
+
+          <div class="robot-area">
+            <div class="assist-bubble">
+              <strong>24/7</strong>
+              <span>Smart assistance available</span>
+            </div>
+
+            <div class="robot-shell">
+              <div class="robot-topbar">
+                <span>AI Guide Online</span>
+                <span class="assist-mode">Assist Mode</span>
+              </div>
+
+              <div class="robot-stage">
+                <div class="robot-scene">
+                  <button class="status-btn" id="statusBtn">
+                    <span class="dot-wrap">
+                      <span class="dot-ping online" id="statusPing"></span>
+                      <span class="dot-core online" id="statusCore"></span>
+                    </span>
+                    <span id="statusText">Online</span>
+                  </button>
+
+                  <div class="shadow-glow"></div>
+
+                  <div class="robot-wrap">
+                    <div class="orb-1"></div>
+                    <div class="orb-2"></div>
+
+                    <div class="robot-body-wrap">
+                      <div class="robot-head">
+                        <div class="robot-face">
+                          <div id="eyeLeft" class="eye left open"></div>
+                          <div id="eyeRight" class="eye right open"></div>
+                          <div id="mouth" class="mouth online"></div>
+                          <div class="antenna-stick"></div>
+                          <div id="antennaDot" class="antenna-dot online"></div>
+                        </div>
+                      </div>
+
+                      <div class="robot-torso">
+                        <div class="torso-line"></div>
+                        <div class="screen">
+                          <div class="screen-top">
+                            <span>Assistant</span>
+                            <span id="screenState">Online</span>
+                          </div>
+
+                          <div class="message-box">
+                            <small>Status</small>
+                            <div class="message-text" id="robotMessage">Welcome to AI Natives</div>
+                          </div>
+
+                          <div class="feature-list" id="featureList"></div>
+
+                          <div class="ready-state online" id="readyState">
+                            <span class="dot-wrap">
+                              <span class="dot-ping online" id="readyPing"></span>
+                              <span class="dot-core online" id="readyCore"></span>
+                            </span>
+                            <span id="readyText">Ready to assist</span>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="arm left"></div>
+                      <div id="rightArm" class="arm right rest"></div>
+
+                      <div class="legs">
+                        <div class="leg"></div>
+                        <div class="leg"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="robot-caption">
+                <small>Guide feature</small>
+                <strong>Modern AI assistant with active status, welcome message, and live feature display</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="tour" class="section">
+          <div class="two-col">
+            <div class="panel-dark">
+              <div class="section-badge">Website tour</div>
+              <h2>Take a full video tour with voice guidance.</h2>
+              <p>
+                This section can play a guided video that explains the homepage, accessibility tools, jobs area,
+                employer features, and how users can move through the platform with support from the AI robot.
+              </p>
+              <div class="tour-frame">
+                <div class="video-placeholder">
+                  <div class="video-inner">
+                    <div>
+                      <div class="play-circle">▶</div>
+                      <div style="font-size:18px;font-weight:800;">AI Natives Guided Website Tour</div>
+                      <div style="margin-top:8px;font-size:14px;color:rgba(255,255,255,0.7);">Video with voice narration explaining all website sections</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-light">
+              <div class="section-badge">Tour highlights</div>
+              <div class="highlight-list" id="tourHighlights"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="about" class="section">
+          <div class="about-grid">
+            <div class="panel-light">
+              <div class="section-badge">About us</div>
+              <h2 style="font-size:40px;">A platform designed for access, inclusion, and opportunity.</h2>
+            </div>
+
+            <div class="panel-dark">
+              <p style="font-size:18px; line-height:1.8; margin-top:0;">
+                AI Natives brings together accessibility support, communication tools, navigation assistance,
+                and job searching in one platform. The goal is to help users interact with technology more easily
+                and connect with real employment opportunities.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="accessibility" class="section">
+          <div class="three-col" id="stepsGrid"></div>
+        </section>
+
+        <section id="jobs" class="section">
+          <div class="two-col">
+            <div class="panel-white">
+              <div class="section-badge">Jobs</div>
+              <h2>Search openings, apply easily, and stay guided.</h2>
+              <p>
+                Users can explore job opportunities, review requirements, and apply through a guided experience.
+                Employers can post jobs and manage applicants through their own dashboard.
+              </p>
+            </div>
+
+            <div class="panel-soft">
+              <div class="jobs-list" id="jobsList"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div id="aboutPage" class="page-view">
+        <div class="empty-page"></div>
+      </div>
+
+      <div id="contactPage" class="page-view">
+        <div class="empty-page"></div>
+      </div>
+    </main>
+  </div>
+<script src="main.js"></script>
+</body>
+</html>
